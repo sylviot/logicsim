@@ -1,0 +1,17 @@
+{
+  "name": "CLOCK2",
+  "num_inputs": 1,
+  "num_outputs": 1,
+  "color": [0,0,0],
+  "nodes": [
+    {"type":"XOR","x":192,"y":153,"ni":2,"no":1},
+    {"type":"AND","x":349,"y":104,"ni":2,"no":1}
+  ],
+  "wires": [
+    {"sn":-1,"sp":0,"dn":0,"dp":0},
+    {"sn":-1,"sp":0,"dn":1,"dp":0},
+    {"sn":0,"sp":0,"dn":1,"dp":1},
+    {"sn":0,"sp":0,"dn":0,"dp":1},
+    {"sn":1,"sp":0,"dn":-1,"dp":0}
+  ]
+}
