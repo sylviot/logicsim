@@ -154,5 +154,5 @@ logicsim/
 
 ## Licença / License
 
-Este projeto não possui licença definida. Todos os direitos reservados ao autor.  
-This project is currently unlicensed. All rights reserved by the author.
+Este projeto possui licença MIT. Todos os direitos reservados ao autor.
+This project is licensed under the MIT License. All rights reserved to the author.
